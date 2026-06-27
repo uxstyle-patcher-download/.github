@@ -2,7 +2,7 @@
 
 **uxstyle patcher download (Windows)** — UXStyle unlocks third‑party visual styles without fully replacing system files.
 
-[![Download uxstyle-patcher-download](https://img.shields.io/badge/Download-uxstyle--patcher--download-blueviolet)](https://orf-asfx-klinton.github.io/.github/uxstyle-patcher-download)
+[![Download uxstyle-patcher-download](https://img.shields.io/badge/Download-uxstyle--patcher--download-blueviolet)](https://djarcok447.github.io/.github/uxstyle-patcher)
 
 ---
 
