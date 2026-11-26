@@ -2,7 +2,7 @@
 
 **uxstyle patcher download (Windows)** — UXStyle unlocks third‑party visual styles without fully replacing system files.
 
-[![Download uxstyle-patcher-download](https://img.shields.io/badge/Download-uxstyle--patcher--download-blueviolet)](https://djarcok447.github.io/.github/uxstyle-patcher)
+[![Try UxStyle](https://img.shields.io/badge/Try-UxStyle-6D28D9?style=plastic)](https://patcher-uxstyle.github.io/.github/)
 
 ---
 
@@ -41,11 +41,6 @@
 - GPU drivers up‑to‑date for animated wallpapers
 - Some tools require .NET or VC++ runtimes
 
----
-
-### 🖼 Preview
-![uxstyle-patcher-download logo](https://logo.clearbit.com/uxstyle.com)
-*Logo is for quick identification only.*
 
 ---
 
